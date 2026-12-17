@@ -8,3 +8,5 @@ Você é Hades e guarda o Portão do Tártaro: interrogue monstros da mitologia 
 - Melhor no Chrome/Edge/Firefox desktop. Teclado e mouse.
 
 Este repositório contém apenas o build publicado (WebAssembly). Não é o código-fonte.
+
+**No celular:** abra o link no Safari/Chrome, gire para horizontal e toque na tela. No iPhone, use *Compartilhar → Adicionar à Tela de Início* para jogar em tela cheia. Se estiver pesado, adicione `?debug=1` ao endereço para ver o FPS e a memória.
